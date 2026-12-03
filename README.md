@@ -2,7 +2,7 @@
 
 **Verificação defensiva de respostas de autenticação WebAuthn com vinculação criptográfica ao domínio e ao desafio, validação de flags e contadores, e proteção contra reutilização de desafios em um único processo.**
 
-> **v0.1.0 — biblioteca de escopo intencionalmente restrito, experimental e não auditada independentemente.** Não é um servidor WebAuthn completo, não implementa registro de credenciais ou validação de attestation, não oferece sessão de login pronta e não deve ser utilizada isoladamente como sistema de autenticação em produção. Para integração completa prefira bibliotecas maduras como SimpleWebAuthn.
+> **Biblioteca de escopo intencionalmente restrito, experimental e não auditada independentemente.** Consulte a [release atual](https://github.com/felipewatter/passkey-assertion-guard/releases/latest). Não é um servidor WebAuthn completo, não implementa registro de credenciais ou validação de attestation, não oferece sessão de login pronta e não deve ser utilizada isoladamente como sistema de autenticação em produção. Para integração completa prefira bibliotecas maduras como SimpleWebAuthn.
 
 ## Problema de segurança
 
