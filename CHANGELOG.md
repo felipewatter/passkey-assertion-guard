@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.1.2] - 2026-12-03
+
+- Synchronize published documentation, CI maintenance and CLI/package version; assertion validation unchanged.
+
 ## [0.1.0] — 2026-11-01
 
 - Implementado verificador de assertions WebAuthn com assinatura ES256 (P-256) e Ed25519.

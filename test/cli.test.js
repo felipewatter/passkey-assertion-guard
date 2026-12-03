@@ -1,3 +1,4 @@
+import {readFile} from 'node:fs/promises';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { main } from '../src/cli.js';
@@ -8,7 +9,7 @@ test('CLI help describes scope and limitations',async()=>{
 });
 test('CLI version matches package version',async()=>{
   const log=logger();assert.equal(await main(['--version'],log),0);
-  assert.equal(log.output[0],'0.1.0');
+  assert.equal(log.output[0],JSON.parse(await readFile(new URL('../package.json',import.meta.url),'utf8')).version);
 });
 test('CLI rejects unsupported commands without exposing input',async()=>{
   const log=logger();assert.equal(await main(['verify','PRIVATE_STRING'],log),2);
