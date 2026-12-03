@@ -1,6 +1,6 @@
 {
   "name": "@felipewatter/passkey-assertion-guard",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Offline WebAuthn authentication assertion verifier with in-memory one-time challenges, RP binding and sign counter rules",
   "type": "module",
   "engines": {

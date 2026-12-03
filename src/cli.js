@@ -13,7 +13,7 @@ Use the exported library for trusted server-side verification.
 `;
 export async function main(argv=process.argv.slice(2),log=console) {
   if(argv.length===1&&['--help','-h'].includes(argv[0])){log.log(HELP);return 0;}
-  if(argv.length===1&&['--version','-v'].includes(argv[0])){log.log('0.1.0');return 0;}
+  if(argv.length===1&&['--version','-v'].includes(argv[0])){log.log('0.1.2');return 0;}
   if(argv.length===1&&argv[0]==='demo'){
     try {await runDemo(log);return 0;}catch{log.error('ERROR: demo verification failed');return 2;}
   }
